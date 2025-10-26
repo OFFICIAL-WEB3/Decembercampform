@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en"> 
+ <head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>RCCG Rivers 21 Camp Registration</title> 
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #000;
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 30px;
+      border: 1px solid #aaa;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      text-transform: uppercase;
+      margin-bottom: 0;
+    }
+
+    h4 {
+      text-align: center;
+      font-weight: normal;
+      margin-top: 4px;
+    }
+
+    .passport {
+      width: 200px;
+      height: 150px;
+      border: 1px solid #000;
+      margin: 15px auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      font-size: 12px;
+    }
+
+    .passport img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    form label {
+      display: inline-block;
+      width: 150px;
+      font-weight: bold;
+    }
+
+    input[type="text"], input[type="date"], input[type="tel"], textarea {
+      width: calc(100% - 160px);
+      padding: 5px;
+      margin-bottom: 8px;
+    }
+
+    textarea {
+      height: 50px;
+      resize: vertical;
+    }
+
+    .section-title {
+      margin-top: 20px;
+      font-weight: bold;
+      border-bottom: 1px solid #000;
+      margin-bottom: 10px;
+    }
+
+    .rules {
+      font-size: 14px;
+      margin-left: 20px;
+    }
+
+    .buttons {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    button {
+      background: #003366;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      margin: 5px;
+    }
+
+    button:hover {
+      background: #004c99;
+    }
+
+    .tribe {
+      text-align: center;
+      font-weight: bold;
+      margin-top: 5px;
+      font-style: italic;
+      color: #333;
+    }
+
+    @media print {
+      button {
+        display: none;
+      }
+    }
+  </style> 
+ </head> 
+ <body> 
+  <h2>RCCG Rivers 21</h2> 
+  <h4>Registration Form for Junior Church Camp Out</h4> 
+  <div class="tribe" id="tribeName">
+   (Tribe of Levi)
+  </div> 
+  <div class="passport" id="passportBox"> <span>Affix Passport Photograph Here</span> 
+  </div> 
+  <input type="file" id="photoUpload" accept="image/*"> 
+  <form id="campForm"> 
+   <div class="section-title">
+    Participant Information
+   </div> <label>Full Name:</label>
+   <input type="text" name="fullname" required>
+   <br> <label>Phone Number:</label>
+   <input type="tel" name="phone" required>
+   <br> <label>Area / Parish:</label>
+   <input type="text" name="parish" required>
+   <br> <label>Date of Birth:</label>
+   <input type="date" name="dob" required>
+   <br> <label>Gender:</label> 
+   <input type="radio" name="gender" value="Male" required> Male 
+   <input type="radio" name="gender" value="Female" required> Female
+   <br> 
+   <div class="section-title">
+    Contact Information
+   </div> <label>Teacher's Name:</label>
+   <input type="text" name="teacher" required>
+   <br> <label>Teacher's Phone:</label>
+   <input type="tel" name="teacherPhone" required>
+   <br> <label>Parent/Guardian's Name:</label>
+   <input type="text" name="guardian" required>
+   <br> <label>Parent/Guardian's Phone:</label>
+   <input type="tel" name="guardianPhone" required>
+   <br> 
+   <div class="section-title">
+    Health Information
+   </div> <label>Allergies:</label>
+   <input type="text" name="allergies">
+   <br> <label>Any Health Issues We Should Know About:</label> <textarea name="health"></textarea>
+   <br> 
+   <div class="section-title">
+    Camp Rules and Regulations
+   </div> 
+   <ol class="rules"> 
+    <li>Dress code: Smart and decent. No indecent dressing.</li> 
+    <li>Respect all camp leaders, teachers, and fellow campers.</li> 
+    <li>No use of foul language or inappropriate behavior.</li> 
+    <li>Participation in all activities is mandatory.</li> 
+    <li>Keep the camp environment clean at all times.</li> 
+    <li>No phones or electronic gadgets unless permitted.</li> 
+    <li>Show the love of Christ in words and actions.</li> 
+    <li>No loitering after lights out.</li> 
+    <li>Male and female campers must respect boundaries — no visiting hostels of the opposite sex.</li> 
+    <p>(Additional rules may be stated during camp orientation.)</p> 
+   </ol> 
+   <div class="section-title">
+    Declaration
+   </div> 
+   <p>I, <input type="text" name="camperName" required style="width:200px;">, agree to abide by all camp rules and conduct myself responsibly throughout the camp.</p> 
+   <p>Signature of Camper: _____________________ &nbsp;&nbsp;&nbsp; Date: <input type="date" name="camperDate"></p> 
+   <div class="section-title">
+    Parent/Guardian’s Consent
+   </div> 
+   <p>I give permission for my child to attend the RCCG Rivers 21 Junior Church Camp Out and agree that the organizers will not be held liable for any unforeseen incidents beyond reasonable control.</p> 
+   <p>Parent/Guardian’s Signature: _____________________ &nbsp;&nbsp;&nbsp; Date: <input type="date" name="guardianDate"></p> 
+   <p><b>Olayinka Wordu</b> &nbsp;&nbsp;&nbsp;&nbsp; Provincial Coordinator &nbsp;&nbsp;&nbsp;&nbsp; Sign: ______________________</p> 
+   <p><b>Pst. Abimbola Onyemeosi</b> &nbsp;&nbsp;&nbsp;&nbsp; WPICP &nbsp;&nbsp;&nbsp;&nbsp; Sign: ______________________</p> 
+   <div class="buttons"> <button type="submit">Submit</button> <button type="button" id="printBtn">Print Form</button> 
+   </div> 
+  </form> 
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2/dist/email.min.js"></script> 
+  <script>
+    (function(){
+      emailjs.init("cf2-DOC6kj75CLPf-"); // Replace with your EmailJS Public Key
+    })();
+
+    const tribes = [
+      "Judah", "Reuben", "Gad", "Asher", "Naphtali", "Manasseh",
+      "Simeon", "Levi", "Issachar", "Zebulun", "Ephraim", "Benjamin"
+    ];
+    document.getElementById("tribeName").textContent = "(Tribe of " + tribes[Math.floor(Math.random() * tribes.length)] + ")";
+
+    // Handle photo upload
+    document.getElementById("photoUpload").addEventListener("change", function(event){
+      const file = event.target.files[0];
+      if(file){
+        const reader = new FileReader();
+        reader.onload = function(e){
+          const box = document.getElementById("passportBox");
+          box.innerHTML = "";
+          const img = document.createElement("img");
+          img.src = e.target.result;
+          box.appendChild(img);
+        }
+        reader.readAsDataURL(file);
+      }
+    });
+
+    // Submit form via EmailJS
+    document.getElementById("campForm").addEventListener("submit", function(e){
+      e.preventDefault();
+
+      emailjs.sendForm("service_h5fwqom", "template_w1hrfth", this)
+        .then(() => {
+          alert("✅ Form submitted successfully!");
+        }, (error) => {
+          alert("❌ Failed to send: " + JSON.stringify(error));
+        });
+    });
+
+    // Print form
+    document.getElementById("printBtn").addEventListener("click", () => {
+      window.print();
+    });
+  </script> 
+ 
+</body></html>
